@@ -72,3 +72,4 @@ export default defineConfig([
 ])
 ```
 # solo-level-gym
+# solo-level-gym
